@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Киберспорт әлемі</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ Тақырып және навигация ============ -->
+<header class="top">
+  <a class="logo" href="#home"><span class="logo-mark">KÆ</span> Киберспорт әлемі</a>
+  <button class="burger" id="burger" aria-label="Мәзірді ашу" aria-expanded="false">☰</button>
+  <nav class="nav" id="nav">
+    <a href="#home">Басты бет</a>
+    <a href="#games">Ойындар</a>
+    <a href="#teams">Командалар</a>
+    <a href="#tournaments">Турнирлер</a>
+    <a href="#agent">AI көмекші</a>
+    <a href="#contact">Байланыс</a>
+  </nav>
+</header>
+
+<main>
+<!-- ============ Басты бет ============ -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <h1>Киберспорт әлемі</h1>
+    <p class="lead">Әлемдегі ең танымал киберспорт ойындары, чемпион командалар мен ірі турнирлер — бір сайтта. Сұрағыңыз болса, AI көмекшіміз «Арена» жауап береді.</p>
+    <div class="hero-btns">
+      <a class="btn btn-dark" href="#games">Ойындармен танысу</a>
+      <a class="btn btn-light" href="#agent">AI көмекшіден сұрау</a>
+    </div>
+  </div>
+
+  <!-- Арена суреті (SVG) -->
+  <svg class="arena" viewBox="0 0 1200 400" role="img" aria-label="Киберспорт аренасы: сахна, үлкен экрандағы турнир кестесі, екі команданың үстелдері және көрермендер">
+    <defs>
+      <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity=".35"/>
+        <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="screenGlow" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#1d2130"/>
+        <stop offset="1" stop-color="#0d0f16"/>
+      </linearGradient>
+    </defs>
+    <!-- прожекторлар -->
+    <polygon points="150,0 190,0 330,330 40,330" fill="url(#beam)"/>
+    <polygon points="1010,0 1050,0 1160,330 870,330" fill="url(#beam)"/>
+    <!-- үлкен экран -->
+    <rect x="360" y="24" width="480" height="236" rx="12" fill="#0b0c10"/>
+    <rect x="372" y="36" width="456" height="212" rx="6" fill="url(#screenGlow)"/>
+    <g stroke="#ffffff" stroke-opacity=".75" stroke-width="3" fill="none">
+      <!-- сол жақ тор -->
+      <path d="M400 70h60v40h-60M400 110h60M460 90h40v80h-40M400 150h60v40h-60M400 190h60M500 130h50"/>
+      <!-- оң жақ тор -->
+      <path d="M800 70h-60v40h60M800 110h-60M740 90h-40v80h40M800 150h-60v40h60M800 190h-60M700 130h-50"/>
+    </g>
+    <g fill="#ffffff" fill-opacity=".9">
+      <rect x="392" y="62" width="44" height="14" rx="3"/><rect x="392" y="102" width="44" height="14" rx="3"/>
+      <rect x="392" y="142" width="44" height="14" rx="3"/><rect x="392" y="182" width="44" height="14" rx="3"/>
+      <rect x="764" y="62" width="44" height="14" rx="3"/><rect x="764" y="102" width="44" height="14" rx="3"/>
+      <rect x="764" y="142" width="44" height="14" rx="3"/><rect x="764" y="182" width="44" height="14" rx="3"/>
+    </g>
+    <!-- кубок -->
+    <g transform="translate(600 132)">
+      <ellipse cx="0" cy="52" rx="34" ry="7" fill="#000" opacity=".45"/>
+      <path d="M-30 -48h60c0 40-12 58-30 62c-18-4-30-22-30-62z" fill="#ffcc00"/>
+      <path d="M-30 -40c-22 0-22 30 2 30M30 -40c22 0 22 30-2 30" stroke="#ffcc00" stroke-width="6" fill="none"/>
+      <rect x="-7" y="14" width="14" height="20" fill="#e0a800"/>
+      <rect x="-24" y="34" width="48" height="12" rx="3" fill="#ffcc00"/>
+      <path d="M-18 -44h10c-2 26 2 40 8 52c-12-6-18-24-18-52z" fill="#fff" opacity=".45"/>
+    </g>
+    <!-- сахна -->
+    <polygon points="200,270 1000,270 1090,330 110,330" fill="#a30f14"/>
+    <polygon points="200,270 1000,270 1006,276 194,276" fill="#ff6b6f" opacity=".6"/>
+    <!-- команда үстелдері -->
+    <g transform="translate(196 262)">
+      <g fill="#12141a"><circle cx="18" cy="0" r="11"/><circle cx="54" cy="0" r="11"/><circle cx="90" cy="0" r="11"/><circle cx="126" cy="0" r="11"/><circle cx="162" cy="0" r="11"/></g>
+      <rect x="0" y="12" width="180" height="32" rx="4" fill="#12141a"/>
+      <rect x="0" y="12" width="180" height="4" fill="#ffcc00"/>
+    </g>
+    <g transform="translate(824 262)">
+      <g fill="#12141a"><circle cx="18" cy="0" r="11"/><circle cx="54" cy="0" r="11"/><circle cx="90" cy="0" r="11"/><circle cx="126" cy="0" r="11"/><circle cx="162" cy="0" r="11"/></g>
+      <rect x="0" y="12" width="180" height="32" rx="4" fill="#12141a"/>
+      <rect x="0" y="12" width="180" height="4" fill="#ffffff"/>
+    </g>
+    <!-- көрермендер (app.js арқылы салынады) -->
+    <g id="crowd"></g>
+  </svg>
+</section>
+
+<!-- ============ Қысқаша статистика ============ -->
+<div class="stats" id="stats"></div>
+
+<!-- ============ Киберспорт дегеніміз не ============ -->
+<section id="about" class="band">
+  <h2>Киберспорт дегеніміз не?</h2>
+  <p class="sub">Киберспорт — компьютерлік және мобильді ойындар бойынша өтетін кәсіби жарыстар. Бүгінде бұл — өз лигалары, жаттықтырушылары және миллиондаған жанкүйері бар толыққанды индустрия.</p>
+  <div class="facts">
+    <article class="fact">
+      <h3>Кәсіби командалар</h3>
+      <p>Ойыншылар күн сайын жаттығады, команданың жаттықтырушысы мен аналитигі болады, ал ірі командалар бірнеше ойын бойынша құрама жасақтайды.</p>
+    </article>
+    <article class="fact">
+      <h3>Әлемдік турнирлер</h3>
+      <p>Ірі жарыстар стадиондар мен арнайы ареналарда өтеді, ал финалдарды онлайн трансляция арқылы миллиондаған адам көреді.</p>
+    </article>
+    <article class="fact">
+      <h3>Жаңа мамандықтар</h3>
+      <p>Ойыншыдан бөлек комментатор, турнир ұйымдастырушысы, аналитик, стример сияқты мамандықтар пайда болды.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ Ойындар ============ -->
+<section id="games" class="band">
+  <h2>Киберспорт ойындары</h2>
+  <p class="sub">Жанр бойынша сүзгіні таңдаңыз. Кез келген ойын туралы AI көмекшіден сұрай аласыз.</p>
+  <div class="filters" id="filters" role="group" aria-label="Жанр бойынша сүзгі"></div>
+  <div class="cards" id="gameCards"></div>
+</section>
+
+<!-- ============ Командалар ============ -->
+<section id="teams" class="band band-ink">
+  <h2>Танымал командалар</h2>
+  <p class="sub">Әлемдік киберспорттағы ең атақты ұйымдар мен олардың жетістіктері.</p>
+  <div class="table-wrap">
+    <table class="stack" id="teamTable">
+      <thead><tr><th>Команда</th><th>Аймақ</th><th>Құрылған жылы</th><th>Ойындары</th><th>Басты жетістіктері</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ Турнирлер ============ -->
+<section id="tournaments" class="band">
+  <h2>Ірі турнирлер</h2>
+  <p class="sub">Турнирлер алғаш өткен жылы бойынша реттелген.</p>
+  <ol class="timeline" id="timeline"></ol>
+</section>
+
+<!-- ============ AI агент ============ -->
+<section id="agent" class="band band-red">
+  <div class="agent-grid">
+    <div class="agent-info">
+      <h2>AI көмекші «Арена»</h2>
+      <p>«Арена» сайт мазмұнын біледі және сұрағыңызға жауап береді. Ол:</p>
+      <ul>
+        <li>ойындар, командалар, турнирлер туралы айтып береді;</li>
+        <li>екі ойынды немесе команданы салыстырады;</li>
+        <li>сізге ұнайтын жанрға қарай ойын ұсынады;</li>
+        <li>сайттың керек бөліміне апарады;</li>
+        <li>атыңызды және соңғы тақырыпты есте сақтайды.</li>
+      </ul>
+      <p class="hint">Мысалы: «Менің атым Айдос», «NAVI мен Fnatic айырмашылығы», «Турнирлер бөліміне апар».</p>
+    </div>
+    <div class="chat" aria-label="AI көмекшімен чат">
+      <div class="chat-head"><span class="dot"></span> Арена · онлайн</div>
+      <div class="chat-log" id="chatLog" aria-live="polite"></div>
+      <div class="chips" id="chatChips"></div>
+      <form class="chat-form" id="chatForm" autocomplete="off">
+        <input id="chatInput" type="text" placeholder="Сұрағыңызды жазыңыз…" aria-label="Сұрақ">
+        <button class="btn btn-dark" type="submit">Жіберу</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Байланыс / Кері байланыс ============ -->
+<section id="contact" class="band">
+  <h2>Байланыс және кері байланыс</h2>
+  <p class="sub">Сайт туралы пікіріңізді немесе ұсынысыңызды қалдырыңыз.</p>
+  <div class="contact-grid">
+    <form class="fb" id="fbForm" novalidate>
+      <label for="fbName">Атыңыз</label>
+      <input id="fbName" type="text" placeholder="Мысалы, Айдос">
+      <label for="fbEmail">Электрондық пошта</label>
+      <input id="fbEmail" type="email" placeholder="name@mail.kz">
+      <label for="fbTopic">Тақырыбы</label>
+      <select id="fbTopic">
+        <option>Сайт туралы пікір</option>
+        <option>Жаңа ойын қосу ұсынысы</option>
+        <option>AI көмекші туралы</option>
+        <option>Басқа</option>
+      </select>
+      <label for="fbMsg">Хабарлама</label>
+      <textarea id="fbMsg" rows="4" placeholder="Пікіріңізді жазыңыз"></textarea>
+      <p class="err" id="fbErr" role="alert"></p>
+      <button class="btn btn-dark" type="submit">Жіберу</button>
+    </form>
+    <div class="fb-list">
+      <h3>Жіберілген пікірлер</h3>
+      <p class="note">Оқу жобасы: хабарламалар сервердің орнына осы браузерде сақталады.</p>
+      <ul id="fbItems"><li class="empty">Әзірге пікір жоқ.</li></ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <span>© 2026 Киберспорт әлемі</span>
+  <span>Зертханалық жұмыс №14 · HTML, CSS, JavaScript</span>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="agent.js"></script>
+</body>
+</html>
